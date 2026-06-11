@@ -25,5 +25,15 @@ sub-regions: whole tumor (WT), tumor core (TC), and enhancing tumor (ET).
 
 - Dice for WT / TC / ET
 - Normalized Surface Distance for WT / TC / ET
+- HD95 for boundary robustness
 - Sensitivity, precision, specificity
 - Inference time per case
+
+## AWS / SageMaker Deployment Path
+
+- Store NIfTI manifests, fold splits, and predictions in S3.
+- Package preprocessing and inference as ECR containers.
+- Run fold training through SageMaker training jobs.
+- Run validation-mask generation through SageMaker Batch Transform.
+- Track Dice, NSD, HD95, sensitivity, precision, specificity, and latency in
+  SageMaker Experiments / CloudWatch logs.
