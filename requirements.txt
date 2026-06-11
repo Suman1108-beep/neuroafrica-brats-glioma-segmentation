@@ -1,0 +1,7 @@
+nnunetv2
+nibabel
+numpy
+scipy
+tqdm
+torch
+monai
